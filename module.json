@@ -1,0 +1,21 @@
+{
+    "id": "ravenloft-interactive-map",
+    "title": "Ravenloft Interactive Map",
+    "description": "An interactive sliding map interface for Foundry VTT",
+    "version": "1.0.0",
+    "compatibility": {
+        "minimum": "14",
+        "verified": "14"
+    },
+    "authors": [
+        {
+            "name": "Kennedy Grant"
+        }
+    ],
+    "esmodules": [
+        "scripts/main.js"
+    ],
+    "url": "https://github.com/Rhodytheus/ravenloft-interactive-map",
+    "manifest": "https://github.com/Rhodytheus/ravenloft-interactive-map/releases/latest/download/manifest.json",
+    "download": "https://github.com/Rhodytheus/ravenloft-interactive-map/releases/latest/download/package.zip"
+}
